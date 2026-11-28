@@ -53,3 +53,4 @@ sudo make install
 BSD-3-Clause; see [LICENSE](LICENSE). PDFium, built into `cutefish-pdf`, is
 under its own BSD-style licence, in `third_party/pdfium/LICENSE` once
 fetched; its bundled AGG 2.3 under the notices in its sources.
+# cutefish-framework
